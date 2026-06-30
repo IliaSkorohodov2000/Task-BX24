@@ -1,0 +1,8 @@
+<?php
+$MESS['CUSTOM_LEAD_LIST_TMPL_HEADING'] = 'Список лидов';
+$MESS['CUSTOM_LEAD_LIST_TMPL_TITLE'] = 'Название';
+$MESS['CUSTOM_LEAD_LIST_TMPL_DATE'] = 'Дата создания';
+$MESS['CUSTOM_LEAD_LIST_TMPL_SOURCE'] = 'Источник';
+$MESS['CUSTOM_LEAD_LIST_TMPL_RESPONSIBLE'] = 'Ответственный';
+$MESS['CUSTOM_LEAD_LIST_TMPL_STATUS'] = 'Статус';
+$MESS['CUSTOM_LEAD_LIST_TMPL_CHECKED'] = 'Проверено';

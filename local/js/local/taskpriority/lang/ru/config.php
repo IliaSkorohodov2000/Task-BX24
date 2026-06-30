@@ -1,0 +1,19 @@
+<?php
+$MESS["TASK_PRIORITY_HEADING"] = "Список задач";
+$MESS["TASK_PRIORITY_TITLE"] = "Название";
+$MESS["TASK_PRIORITY_DATE"] = "Дата постановки";
+$MESS["TASK_PRIORITY_RESPONSIBLE"] = "Ответственный";
+$MESS["TASK_PRIORITY_CREATOR"] = "Постановщик";
+$MESS["TASK_PRIORITY_PRIORITY"] = "Приоритет";
+$MESS["TASK_PRIORITY_ACTIONS"] = "Действия";
+$MESS["TASK_PRIORITY_UP"] = "+";
+$MESS["TASK_PRIORITY_DOWN"] = "–";
+$MESS["TASK_PRIORITY_HISTORY_HEADING"] = "История изменений";
+$MESS["TASK_PRIORITY_HISTORY_TASK"] = "Задача";
+$MESS["TASK_PRIORITY_HISTORY_USER"] = "Пользователь";
+$MESS["TASK_PRIORITY_HISTORY_OLD"] = "Было";
+$MESS["TASK_PRIORITY_HISTORY_NEW"] = "Стало";
+$MESS["TASK_PRIORITY_HISTORY_DIRECTION"] = "Направление";
+$MESS["TASK_PRIORITY_HISTORY_DATE"] = "Дата";
+$MESS["TASK_PRIORITY_ERROR_CHANGE"] = "Ошибка при изменении приоритета";
+$MESS["TASK_PRIORITY_NO_TASKS"] = "Нет активных задач";
